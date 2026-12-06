@@ -1,0 +1,8 @@
+/* Meta AI entry points. Active only when "Show Meta AI" is off (meta-ai.js sets the attribute). */
+
+/* Left navbar button. The label is English-only; other WhatsApp languages keep it. */
+html[data-hide-meta-ai] [data-testid="navbar-primary-section"] div:has(> span button[aria-label="Meta AI"]),
+/* "Ask Meta AI" tile on the empty (no chat open) screen. The icon's gradient id is the same in every language. */
+html[data-hide-meta-ai] [data-testid^="intro-panel-empty-state-action-tile-grou"] > div:has([id^="WDSIconWdsIcLogoMetaAi"]) {
+  display: none !important;
+}

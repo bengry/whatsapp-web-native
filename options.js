@@ -8,3 +8,9 @@ chrome.storage.sync.get({ dateLocale: "" }, ({ dateLocale }) => {
   select.value = dateLocale;
 });
 select.addEventListener("change", () => chrome.storage.sync.set({ dateLocale: select.value }));
+
+const showMetaAI = document.getElementById("showMetaAI");
+chrome.storage.sync.get({ showMetaAI: true }, (items) => {
+  showMetaAI.checked = items.showMetaAI;
+});
+showMetaAI.addEventListener("change", () => chrome.storage.sync.set({ showMetaAI: showMetaAI.checked }));
