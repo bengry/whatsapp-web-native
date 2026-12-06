@@ -61,7 +61,7 @@ Restyles WhatsApp Web and adds keyboard shortcuts so it looks and behaves like t
 The extension's only purpose is to change WhatsApp Web, so its styles and keyboard handling run on that site and nowhere else.
 
 **Storage permission justification:**
-Saves the date format and the "Show Meta AI" choice the user picks on the options page.
+Saves two settings the user picks on the options page: the date format and whether to show Meta AI. The content script on web.whatsapp.com reads them to show chat dates in that format and to hide Meta AI when the user turns it off. No other data is stored.
 
 **Remote code:** No, I am not using remote code.
 
