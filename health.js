@@ -21,6 +21,7 @@ const STARTUP_CHECKS = [
     name: "download card",
     test: () => document.querySelector(SELECTORS.openChat) !== null || document.querySelector(SELECTORS.nagCard) !== null,
   },
+  { name: "chat list dates", test: () => document.querySelector(SELECTORS.chatListDate) !== null },
   {
     name: "styles injected",
     test: () => getComputedStyle(document.querySelector(SELECTORS.chatRow)).fontFamily.includes("apple-system"),

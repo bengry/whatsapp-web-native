@@ -21,6 +21,7 @@ Make WhatsApp Web look and behave like the WhatsApp Mac app.
 WHAT IT DOES
 • Mac look: SF Pro (the Mac system font) and thin scrollbars that appear only when you hover.
 • Right-to-left that reads right: Hebrew and Arabic messages align right, line by line, and the timestamp moves to the left so it never covers the last line.
+• Your date format: dates show as 08/11/2026 or 2026-11-08 (your browser's format by default), not WhatsApp's 11/8/2026.
 • No nags: hides the "Download the app" card and the "See more chat history on the app" strip.
 • Mac app shortcuts: ⌘1–9 opens a chat, ⌘⇧] and ⌘⇧[ move to the next and previous chat, and ⌘N, ⌘F, ⌘⇧U, ⌘⇧M, ⌘⇧E, ⌘⇧P and ⌘, work like in the Mac app.
 • Breaks safely: if WhatsApp changes its page, WhatsApp keeps working, and a small orange dot in the corner tells you which part stopped working.
@@ -29,7 +30,7 @@ ABOUT THE SHORTCUTS
 Chrome keeps some keys for itself, such as ⌘N and ⌘1–9. To get them, install WhatsApp Web as an app (Chrome menu → Cast, save, and share → Install page as app) and add the free Karabiner-Elements rule from https://github.com/bengry/whatsapp-web-native (look in the karabiner folder). The look, right-to-left fixes and nag removal work without it.
 
 PRIVACY
-The extension runs only on web.whatsapp.com. It collects no data, sends nothing anywhere, has no extra permissions, and loads no remote code. It only adds styles and keyboard handling to the page.
+The extension runs only on web.whatsapp.com. It collects no data, sends nothing anywhere, and loads no remote code. Its only permission is storage, for your date format setting. It only adds styles, keyboard handling and date formatting to the page.
 
 Unofficial. Not affiliated with, endorsed by, or sponsored by WhatsApp or Meta. WhatsApp is a trademark of WhatsApp LLC.
 ```
@@ -57,6 +58,9 @@ Restyles WhatsApp Web and adds keyboard shortcuts so it looks and behaves like t
 
 **Host permission justification** (content script on `https://web.whatsapp.com/*`):
 The extension's only purpose is to change WhatsApp Web, so its styles and keyboard handling run on that site and nowhere else.
+
+**Storage permission justification:**
+Saves the date format the user picks on the options page.
 
 **Remote code:** No, I am not using remote code.
 

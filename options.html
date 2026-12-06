@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mac Mode for WhatsApp Web</title>
+    <style>
+      body { font: 14px -apple-system, BlinkMacSystemFont, sans-serif; margin: 16px; min-width: 320px; }
+      label { display: flex; gap: 8px; align-items: center; }
+    </style>
+  </head>
+  <body>
+    <label>
+      Date format
+      <select id="dateLocale">
+        <option value="">Browser default</option>
+        <option value="en-GB">DD/MM/YYYY</option>
+        <option value="en-US">M/D/YYYY (WhatsApp default)</option>
+        <option value="de-DE">D.M.YYYY</option>
+        <option value="sv-SE">YYYY-MM-DD</option>
+      </select>
+    </label>
+    <script src="options.js"></script>
+  </body>
+</html>
